@@ -1,8 +1,10 @@
 {
   "strong_scaling_speedup": "25.2×",
-  "strong_scaling_note": "64 cores, FT3",
+  "strong_scaling_note": "32 threads on 64-core node, FT3",
   "gbm_throughput": "2.66M/s",
-  "gbm_note": "C + OpenMP, 10⁹ paths",
+  "gbm_note": "C + OpenMP, 10⁹ paths\nCUDA A100 FP32: 11.61M/s (4.4×)",
+  "cuda_a100_fp32_throughput": "11.61M/s",
+  "cuda_a100_fp32_note": "CUDA A100 FP32 (fast math), 4.4× vs CPU",
   "infiniband_rtt": "2.8 µs",
   "infiniband_rtt_note": "MPI ping-pong, 2 nodes",
   "infiniband_bw": "12.2 GB/s",
@@ -14,7 +16,7 @@
     "quant-trading-models       Python / Monte Carlo / B-S",
     "quant-research-lab         Python / ML / GPU benchmarks",
     "telco-network-automation   Python / fleet probing",
-    "telco-engineering-handbook 7 docs / live website",
+    "telco-engineering-handbook 9 docs / live website",
     "radiolink-clearance        ITU-R P.530 / Fresnel zones"
   ],
   "career_stages": [

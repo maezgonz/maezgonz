@@ -2,7 +2,7 @@
 
 # Hi, I'm Matías González
 
-### Systems Engineer → High-Performance Computing & Quantitative Analysis
+### Senior Infrastructure & Systems Engineer | MSc HPC (CESGA FinisTerrae III)
 
 **17 years mission-critical infrastructure** · **12 at Telefónica (2G→5G)** · **MSc HPC @ USC (BEME scholar)**
 
@@ -29,29 +29,46 @@ The numbers in my dashboard aren't estimates — they're **measured on CESGA Fin
 
 | | Repo | What it does (plain English) | Tech |
 |---|---|---|---|
-| ⚡ | **[hpc-parallel-algorithms](https://github.com/maezgonz/hpc-parallel-algorithms)** | C code that runs on 64-core supercomputers — Monte Carlo simulations, solving physics problems across multiple machines | C · MPI · OpenMP · Slurm |
+| ⚡ | **[hpc-parallel-algorithms](https://github.com/maezgonz/hpc-parallel-algorithms)** | C code that runs on 64-core supercomputers — Monte Carlo simulations, solving physics problems across multiple machines | C · MPI · OpenMP · CUDA · Slurm |
 | 📈 | **[quant-trading-models](https://github.com/maezgonz/quant-trading-models)** | Python tools for pricing financial instruments and measuring portfolio risk | Python · NumPy · pandas |
 | 🧪 | **[quant-research-lab](https://github.com/maezgonz/quant-research-lab)** | Full research lab: market data connectors (Argentine markets), portfolio optimizers, ML forecasting — recently benchmarked on GPU vs CPU | Python · TensorFlow · scikit-learn |
 | 📡 | **[telco-network-automation](https://github.com/maezgonz/telco-network-automation)** | Tools that automate network operations — checking if devices are reachable and detecting configuration drift | Python · concurrent |
-| 📚 | **[telco-engineering-handbook](https://github.com/maezgonz/telco-engineering-handbook)** | 12 years of telecom knowledge distilled into 7 public reference documents — KPIs, alarm correlation, stress testing — published as a [live website](https://maezgonz.github.io/telco-engineering-handbook/) | MkDocs · 3GPP · ITU-T |
-| 📐 | **[radiolink-clearance](https://github.com/maezgonz/radiolink-clearance)** | Engineering tool for microwave link design — calculates Fresnel zones and optimizes antenna tower heights per ITU standards | Python · Streamlit |
-| 📊 | **[bi-sap-supply-chain](https://github.com/maezgonz/bi-sap-supply-chain)** | Business Intelligence dashboard design — star schema, DAX KPIs, executive storytelling for SAP procurement data | Power BI · DAX |
+| 📚 | **[telco-engineering-handbook](https://github.com/maezgonz/telco-engineering-handbook)** | 12 years of telecom knowledge distilled into 9 reference documents — KPIs, alarm correlation, stress testing — published as a [live website](https://maezgonz.github.io/telco-engineering-handbook/) | MkDocs · 3GPP · ITU-T |
 | 📄 | **[cv](https://github.com/maezgonz/cv)** | My CV — auto-rendered to PDF on every commit | Quarto · CI |
+
+<details>
+<summary>Other repositories</summary>
+
+| | Repo | What it does (plain English) | Tech |
+|---|---|---|---|
+| 📐 | **[radiolink-clearance](https://github.com/maezgonz/radiolink-clearance)** | Engineering tool for microwave link design — calculates Fresnel zones and optimizes antenna tower heights per ITU standards | Python · Streamlit |
+
+</details>
 
 ---
 
 ## 🛠 Core Stack
 
+**Production / Systems**
+
 <p align="left">
-  <a href="https://www.cprogramming.com"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="36" height="36"/></a>
-  <a href="https://www.w3schools.com/cpp/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="36" height="36"/></a>
-  <a href="https://www.openmp.org"><img src="https://img.shields.io/badge/OpenMP-4A90D9?style=for-the-badge&labelColor=1B3A57" alt="OpenMP" height="36"/></a>
-  <a href="https://www.mpi-forum.org"><img src="https://img.shields.io/badge/MPI-2E7D32?style=for-the-badge&labelColor=143A1E" alt="MPI" height="36"/></a>
-  <a href="https://slurm.schedmd.com"><img src="https://img.shields.io/badge/Slurm-6A1B9A?style=for-the-badge&labelColor=2E1045" alt="Slurm" height="36"/></a>
-  <a href="https://www.python.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="36" height="36"/></a>
-  <a href="https://numpy.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="36" height="36"/></a>
-  <a href="https://pandas.pydata.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="pandas" width="36" height="36"/></a>
-  <a href="https://www.linux.org"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="36" height="36"/></a>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+  <img src="https://img.shields.io/badge/OpenStack%2FNFV-ED1944?style=for-the-badge&logo=openstack&logoColor=white" alt="OpenStack/NFV"/>
+</p>
+
+**HPC & Parallel (MSc / FT3)**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/OpenMP-4A90D9?style=for-the-badge&labelColor=1B3A57" alt="OpenMP"/>
+  <img src="https://img.shields.io/badge/MPI-2E7D32?style=for-the-badge&labelColor=143A1E" alt="MPI"/>
+  <img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA"/>
+  <img src="https://img.shields.io/badge/Slurm-6A1B9A?style=for-the-badge&labelColor=2E1045" alt="Slurm"/>
 </p>
 
 ---
@@ -65,4 +82,4 @@ The numbers in my dashboard aren't estimates — they're **measured on CESGA Fin
 
 ---
 
-Last edited on: 15/10/2026
+Last edited on: 2026-12-08
